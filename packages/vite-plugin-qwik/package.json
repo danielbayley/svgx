@@ -49,7 +49,7 @@
   },
   "dependencies": {
     "@svgx/vite-plugin-react": "^1.0.1",
-    "vite": "^4.0.4"
+    "vite": "^6.4.2"
   },
   "engines": {
     "node": ">=14.16"
